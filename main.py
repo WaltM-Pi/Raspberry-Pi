@@ -13,7 +13,7 @@ temperature_change = afternoon - morning
 if temperature_change > 0:
   print (f"The temperature has increased {temperature_change:.2f} °F")
 elif temperature_change < 0:
-  print(f"The temperature has decreased {temperature_change:.2f} °F")
+  print(f"The temperature has decreased {abs(temperature_change):.2f} °F")
 else:
   print("The temperature has remained the same.")
   

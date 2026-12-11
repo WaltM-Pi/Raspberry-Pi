@@ -2,9 +2,9 @@
 # Raspberry Pi Zero 2 W
 # Project 001
 temperature = 72.6
-morning= 68.4
-afternoon = 74.8
-night = 70.2
+morning= float(input("What is the current temperature this morning? "))
+afternoon = float(input("What is the current temperature this afternoon? "))
+night = float(input("What is the current temperature this evening? "))
 humidity = 45
 atmospheric_pressure = 1013
 average = (morning + afternoon + night) / 3
